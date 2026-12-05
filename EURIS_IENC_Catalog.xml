@@ -2,11 +2,11 @@
 <RncProductCatalogChartCatalogs>
  <Header>
   <title>EURIS IENC Charts</title>
-  <date_created>2026-12-04</date_created>
-  <time_created>03:20:02</time_created>
-  <date_valid>2026-12-04</date_valid>
-  <time_valid>03:20:02</time_valid>
-  <dt_valid>2026-12-04T03:20:02Z</dt_valid>
+  <date_created>2026-12-05</date_created>
+  <time_created>03:36:01</time_created>
+  <date_valid>2026-12-05</date_valid>
+  <time_valid>03:36:01</time_valid>
+  <dt_valid>2026-12-05T03:36:01Z</dt_valid>
   <ref_spec>Subset of NOAA Rnc Product Catalog Technical Specifications</ref_spec>
   <ref_spec_vers>1.0</ref_spec_vers>
   <s62AgencyCode>0</s62AgencyCode>
@@ -2645,8 +2645,8 @@
   <title>1W7D2220 - Donau km 2220 - km 2230</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=56f22261-6432-4be0-a5d1-80dd4c6b6ed1</zipfile_location>
-  <zipfile_datetime>20260319_063511</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-03-19T06:35:11Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063730</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:30Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1457636286</number>
@@ -2672,8 +2672,8 @@
   <title>1W7D2250 - Donau km 2250 - km 2260</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=c48c311e-790c-400e-b253-4abe6a0f4caf</zipfile_location>
-  <zipfile_datetime>20260319_063512</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-03-19T06:35:12Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063730</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:30Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>219100827</number>
@@ -2681,8 +2681,8 @@
   <title>1W7D2260 - Donau km 2260 - km 2270</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=7da9f449-8f5c-406d-b742-eaae97118d25</zipfile_location>
-  <zipfile_datetime>20260319_063513</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-03-19T06:35:13Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063731</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:31Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1237726136</number>
@@ -2690,8 +2690,8 @@
   <title>1W7D2270 - Donau km 2270 - km 2280</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=75ad7187-aa1f-496f-a6d3-0a3b86ec17ea</zipfile_location>
-  <zipfile_datetime>20260319_063513</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-03-19T06:35:13Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063731</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:31Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3480666561</number>
@@ -2699,8 +2699,8 @@
   <title>1W7D2280 - Donau km 2280 - km 2290</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=450dce67-aa49-4192-8337-9c73ea33c542</zipfile_location>
-  <zipfile_datetime>20260319_063513</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-03-19T06:35:13Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063732</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:32Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2456307985</number>
@@ -2708,8 +2708,8 @@
   <title>1W7D2290 - Donau km 2290 - km 2300</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=42907ea4-dfcc-4dcc-a8f2-c09a20760725</zipfile_location>
-  <zipfile_datetime>20260319_063514</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-03-19T06:35:14Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063732</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:32Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2406183067</number>
@@ -2717,8 +2717,8 @@
   <title>1W7D2300 - Donau km 2300 - km 2310</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=880a81e6-2948-4e80-8434-25f3d9a6f0e6</zipfile_location>
-  <zipfile_datetime>20260319_063514</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-03-19T06:35:14Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063733</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:33Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>4062855678</number>
@@ -2726,8 +2726,8 @@
   <title>1W7D2310 - Donau km 2310 - km 2320</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=d2b4c9fd-0b66-43a5-b06e-153ba8ee44d9</zipfile_location>
-  <zipfile_datetime>20260319_063514</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-03-19T06:35:14Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063733</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:33Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3681541794</number>
@@ -2798,8 +2798,8 @@
   <title>1W7D2390 - Donau km 2390 - km 2401,5</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=2e3cb83a-fca8-4cd5-a71e-41b80921e80d</zipfile_location>
-  <zipfile_datetime>20260319_063517</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-03-19T06:35:17Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063734</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:34Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1448054431</number>
@@ -2816,8 +2816,8 @@
   <title>1W7D2410 - Donau km 2410 - km 2414,7</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=f6012e15-eca6-4d10-9ef0-6259575e4a51</zipfile_location>
-  <zipfile_datetime>20260602_063532</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-06-02T06:35:32Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063734</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:34Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2371582351</number>
@@ -3731,11 +3731,11 @@
  <chart>
   <number>3203774809</number>
   <target_filename>1W7HO000.zip</target_filename>
-  <title>1W7HO000 - Spree-Oder-Wasserstraße - Havel-Oder-Wasserstraße km 0 - km 10</title>
+  <title>1W7HO000 - Untere Havel-Wasserstraße (Spandau - Plaue) - Havel-Oder-Wasserstraße km 0 - km 10</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=070f3eea-2712-4185-a1c6-4ee1ef150099</zipfile_location>
-  <zipfile_datetime>20251019_063802</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-10-19T06:38:02Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063735</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:35Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3192241524</number>
@@ -3743,8 +3743,8 @@
   <title>1W7HO010 - Havel-Oder-Wasserstraße km 10 - km 20</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=282379e3-c3f0-4733-b3f6-46fbf68108cb</zipfile_location>
-  <zipfile_datetime>20260916_063633</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-16T06:36:33Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063735</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:35Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1165126345</number>
@@ -3752,8 +3752,8 @@
   <title>1W7HO020 - Havel-Oder-Wasserstraße km 20 - km 30</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=4f61aaf9-1b4d-4802-afd9-daedce3254be</zipfile_location>
-  <zipfile_datetime>20251019_063803</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-10-19T06:38:03Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063736</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:36Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1465509611</number>
@@ -3761,8 +3761,8 @@
   <title>1W7HO030 - Havel-Oder-Wasserstraße km 30 - km 40</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=d2455c34-2a08-42cf-9b6e-fe3af9f00b3f</zipfile_location>
-  <zipfile_datetime>20251019_063803</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-10-19T06:38:03Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063736</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:36Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2810832769</number>
@@ -3779,8 +3779,8 @@
   <title>1W7HO050 - Havel-Oder-Wasserstraße km 50 - km 60</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=7ef50be5-fb69-4788-b6e3-5e228cf64cd7</zipfile_location>
-  <zipfile_datetime>20251019_063804</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-10-19T06:38:04Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063737</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:37Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>439622579</number>
@@ -3788,8 +3788,8 @@
   <title>1W7HO060 - Havel-Oder-Wasserstraße km 60 - km 70</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=9d8d93e7-8b10-48c9-b347-a77d26efa5eb</zipfile_location>
-  <zipfile_datetime>20251019_063804</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-10-19T06:38:04Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063737</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:37Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2142720620</number>
@@ -3797,8 +3797,8 @@
   <title>1W7HO070 - Havel-Oder-Wasserstraße km 70 - km 80</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=146b5fe5-211e-49e1-89a1-57a3fee38818</zipfile_location>
-  <zipfile_datetime>20251019_063804</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-10-19T06:38:04Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063738</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:38Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2595606093</number>
@@ -3806,8 +3806,8 @@
   <title>1W7HO080 - Havel-Oder-Wasserstraße km 80 - km 90</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=a9363daa-45a8-4a66-9667-04a2eaa9d6a4</zipfile_location>
-  <zipfile_datetime>20251019_063805</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-10-19T06:38:05Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063738</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:38Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2908263024</number>
@@ -3815,8 +3815,8 @@
   <title>1W7HO097 - Oder - Havel-Oder-Wasserstraße km 97 - 107</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=4644f439-b418-4f0e-bffa-ad266bda3cf5</zipfile_location>
-  <zipfile_datetime>20251019_063805</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-10-19T06:38:05Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063739</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:39Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3472009505</number>
@@ -3830,11 +3830,11 @@
  <chart>
   <number>2611907732</number>
   <target_filename>1W7HO117.zip</target_filename>
-  <title>1W7HO117 - Havel-Oder-Wasserstraße km 117 - km 127</title>
+  <title>1W7HO117 - Oder - Havel-Oder-Wasserstraße km 117 - km 127</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=b5dd231d-68ea-4064-9fac-e323d3168758</zipfile_location>
-  <zipfile_datetime>20251019_063806</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-10-19T06:38:06Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063739</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:39Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3886931212</number>
@@ -4766,11 +4766,11 @@
  <chart>
   <number>534170883</number>
   <target_filename>1W7MO000.zip</target_filename>
-  <title>1W7MO000 - Mosel km 0 - km 10</title>
+  <title>1W7MO000 - Rhein - Mosel km 0 - km 10</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=db526d17-d59f-4d81-abb1-f41803f2fbb0</zipfile_location>
-  <zipfile_datetime>20260422_063516</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-04-22T06:35:16Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063740</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:40Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2848778993</number>
@@ -4796,8 +4796,8 @@
   <title>1W7MO030 - Mosel km 30 - km 40</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=89439435-8906-4b3c-813e-4cb5d17d0fdd</zipfile_location>
-  <zipfile_datetime>20260422_063517</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-04-22T06:35:17Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063740</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:40Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2469507722</number>
@@ -4859,8 +4859,8 @@
   <title>1W7MO100 - Mosel km 100 - km 110</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=1edf62a9-0b36-41bb-b660-4309f630d10a</zipfile_location>
-  <zipfile_datetime>20260422_063519</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-04-22T06:35:19Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063741</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:41Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3587979202</number>
@@ -5066,8 +5066,8 @@
   <title>1W7NE080 - Neckar km 80 - km 90</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=cbeb32d0-7a2c-4410-9a56-852d51484fee</zipfile_location>
-  <zipfile_datetime>20250225_063813</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-02-25T06:38:13Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063741</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:41Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>865082243</number>
@@ -5075,8 +5075,8 @@
   <title>1W7NE090 - Neckar km 90 - km 100</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=c7cf0ad6-6e7e-496c-a088-4701667c4a60</zipfile_location>
-  <zipfile_datetime>20250108_063634</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-01-08T06:36:34Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063742</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:42Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2648282714</number>
@@ -5084,8 +5084,8 @@
   <title>1W7NE100 - Neckar km 100 - km 110</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=3cd593d5-05b0-43e1-bb0a-333f070e018e</zipfile_location>
-  <zipfile_datetime>20250108_063634</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-01-08T06:36:34Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063742</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:42Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3694235086</number>
@@ -5093,8 +5093,8 @@
   <title>1W7NE110 - Neckar km 110 - km 120</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=e8b2a469-b72d-4feb-b9f4-032a1db806b6</zipfile_location>
-  <zipfile_datetime>20250108_063634</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-01-08T06:36:34Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063743</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:43Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3346180881</number>
@@ -5102,8 +5102,8 @@
   <title>1W7NE120 - Neckar km 120 - km 130</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=5db3d77d-f467-46c3-871c-dd0f69a8b788</zipfile_location>
-  <zipfile_datetime>20210914_095427</zipfile_datetime>
-  <zipfile_datetime_iso8601>2021-09-14T09:54:27Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063743</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:43Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3974155664</number>
@@ -5111,8 +5111,8 @@
   <title>1W7NE130 - Neckar km 130 - km 140</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=c9bc6a20-cf7d-4c43-8bfa-16bed5cdd3fe</zipfile_location>
-  <zipfile_datetime>20250225_063813</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-02-25T06:38:13Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063744</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:44Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1146295501</number>
@@ -5120,8 +5120,8 @@
   <title>1W7NE140 - Neckar km 140 - km 150</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=43aaa0d2-91eb-4c3f-a766-dd402d78f3ea</zipfile_location>
-  <zipfile_datetime>20210914_095428</zipfile_datetime>
-  <zipfile_datetime_iso8601>2021-09-14T09:54:28Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063744</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:44Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2394381203</number>
@@ -5129,8 +5129,8 @@
   <title>1W7NE150 - Neckar km 150 - km 160</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=021d0155-56bb-44ec-a0cd-5d6f93dd08b4</zipfile_location>
-  <zipfile_datetime>20210914_095428</zipfile_datetime>
-  <zipfile_datetime_iso8601>2021-09-14T09:54:28Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063745</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:45Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2681821564</number>
@@ -5147,8 +5147,8 @@
   <title>1W7NE170 - Neckar km 170 - km 180</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=dbeff489-a125-4261-8bac-0d09e840f623</zipfile_location>
-  <zipfile_datetime>20250108_063635</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-01-08T06:36:35Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063745</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:45Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1898343236</number>
@@ -5156,8 +5156,8 @@
   <title>1W7NE180 - Neckar km 180 - km 190</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=2090567f-e063-4f83-bb14-d8bddde24c53</zipfile_location>
-  <zipfile_datetime>20210914_095429</zipfile_datetime>
-  <zipfile_datetime_iso8601>2021-09-14T09:54:29Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063746</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:46Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>791866583</number>
@@ -5165,8 +5165,8 @@
   <title>1W7NE190 - Neckar km 190 - km 200</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=9ca4c7a9-4ad6-49ab-a842-0a1f700de7e5</zipfile_location>
-  <zipfile_datetime>20210914_095429</zipfile_datetime>
-  <zipfile_datetime_iso8601>2021-09-14T09:54:29Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063746</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:46Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2622393082</number>
@@ -5174,8 +5174,8 @@
   <title>1W7NE200 - Neckar km 200 - km 210</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=60e6ca13-5122-4c15-ad7b-ef320160053c</zipfile_location>
-  <zipfile_datetime>20210914_095429</zipfile_datetime>
-  <zipfile_datetime_iso8601>2021-09-14T09:54:29Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063747</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:47Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>501974309</number>
@@ -5500,8 +5500,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH310 - Rhin - Rhein km 310 - km 320</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=18244f0d-0c66-417b-b67e-c8648e5f2874</zipfile_location>
-  <zipfile_datetime>20260422_063524</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-04-22T06:35:24Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063747</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:47Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2243990829</number>
@@ -5509,8 +5509,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH320 - Rhin - Rhein km 320 - km 330</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=1b4167e4-1ead-4230-bb59-a3fe92e83202</zipfile_location>
-  <zipfile_datetime>20260422_063524</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-04-22T06:35:24Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063748</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:48Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1061814547</number>
@@ -5518,8 +5518,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH330 - Rhin - Rhein km 330 - km 340</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=b8001018-88bd-4643-a021-5ccaebab4fa9</zipfile_location>
-  <zipfile_datetime>20260422_063524</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-04-22T06:35:24Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063748</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:48Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>685213762</number>
@@ -5527,17 +5527,17 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH340 - Rhein km 340 - km 350</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=2919a870-da12-4032-882b-21fc95c86311</zipfile_location>
-  <zipfile_datetime>20260422_063524</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-04-22T06:35:24Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063749</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:49Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2362709904</number>
   <target_filename>1W7RH350.zip</target_filename>
-  <title>1W7RH350 - Rhein km 350 - km 360</title>
+  <title>1W7RH350 - Rhin - Rhein km 350 - km 360</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=55024adb-c675-47f5-94e9-c8d49a74e8ca</zipfile_location>
-  <zipfile_datetime>20260916_063640</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-16T06:36:40Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063749</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:49Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>133770202</number>
@@ -5545,8 +5545,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH360 - Rhein km 360 - km 370</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=c06eb454-fdf8-41a8-930c-c4090d217276</zipfile_location>
-  <zipfile_datetime>20240227_063709</zipfile_datetime>
-  <zipfile_datetime_iso8601>2024-02-27T06:37:09Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063749</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:49Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2830385608</number>
@@ -5554,8 +5554,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH370 - Rhein km 370 - km 380</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=fcdbcdea-7c72-488d-9121-35c0233b593e</zipfile_location>
-  <zipfile_datetime>20240227_063709</zipfile_datetime>
-  <zipfile_datetime_iso8601>2024-02-27T06:37:09Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063750</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:50Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1634451698</number>
@@ -5563,8 +5563,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH380 - Rhein km 380 - km 390</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=f273f9a1-4ff9-4251-b647-effdf885c959</zipfile_location>
-  <zipfile_datetime>20250108_063635</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-01-08T06:36:35Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063750</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:50Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>34788702</number>
@@ -5572,8 +5572,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH390 - Rhein km 390 - km 400</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=7546e412-1345-40ef-8d0e-c150b54bbf26</zipfile_location>
-  <zipfile_datetime>20250108_063635</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-01-08T06:36:35Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063751</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:51Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>353308108</number>
@@ -5581,8 +5581,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH400 - Rhein km 400 - km 410</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=3f96ccef-9837-4d4f-8f50-35c3f1eec4b0</zipfile_location>
-  <zipfile_datetime>20250108_063635</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-01-08T06:36:35Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063751</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:51Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1891598686</number>
@@ -5590,8 +5590,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH410 - Rhein km 410 - km 420</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=390974c9-cb8b-49f5-bbb7-b2c66641f515</zipfile_location>
-  <zipfile_datetime>20251019_063814</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-10-19T06:38:14Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063752</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:52Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>57226246</number>
@@ -5599,8 +5599,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH420 - Rhein km 420 - km 430</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=0aa4fae4-92fb-46f7-8b1c-f9d641ec9ad9</zipfile_location>
-  <zipfile_datetime>20250225_063813</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-02-25T06:38:13Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063753</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:53Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2165057660</number>
@@ -5608,8 +5608,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH430 - Rhein km 430 - km 440</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=1481a2ba-bea8-4a04-9199-3ade63a9c81c</zipfile_location>
-  <zipfile_datetime>20240227_063710</zipfile_datetime>
-  <zipfile_datetime_iso8601>2024-02-27T06:37:10Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063753</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:53Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>4212696303</number>
@@ -5617,8 +5617,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH440 - Rhein km 440 - km 450</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=3fef5e28-522f-48db-bf99-fc0bd4e036d6</zipfile_location>
-  <zipfile_datetime>20240227_063710</zipfile_datetime>
-  <zipfile_datetime_iso8601>2024-02-27T06:37:10Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063754</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:54Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1346668640</number>
@@ -5626,8 +5626,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH450 - Rhein km 450 - km 460</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=d18fe327-ad63-474f-a181-a0966c4061f4</zipfile_location>
-  <zipfile_datetime>20240227_063710</zipfile_datetime>
-  <zipfile_datetime_iso8601>2024-02-27T06:37:10Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063754</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:54Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>666487586</number>
@@ -5635,8 +5635,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH460 - Rhein km 460 - km 470</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=922c8ff2-7c7e-493e-9425-42560bc5d74f</zipfile_location>
-  <zipfile_datetime>20240227_063710</zipfile_datetime>
-  <zipfile_datetime_iso8601>2024-02-27T06:37:10Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063755</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:55Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3387653746</number>
@@ -5644,8 +5644,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH470 - Rhein km 470 - km 480</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=8bdc731b-b9a3-4af2-8d12-6ce4571ff05a</zipfile_location>
-  <zipfile_datetime>20250108_063636</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-01-08T06:36:36Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063755</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:55Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1705148569</number>
@@ -5653,8 +5653,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH480 - Rhein km 480 - km 490</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=fee935fb-dfcd-43c5-95bb-8e4aaf41ca50</zipfile_location>
-  <zipfile_datetime>20250108_063636</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-01-08T06:36:36Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063756</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:56Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1012534120</number>
@@ -5662,8 +5662,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH490 - Main - Rhein km 490 - km 500</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=6132632c-f93a-47f6-8b98-c9985a42c23d</zipfile_location>
-  <zipfile_datetime>20250225_063813</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-02-25T06:38:13Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063756</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:56Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>821588830</number>
@@ -5689,8 +5689,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH520 - Rhein km 520 - km 530</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=8c7af55f-3886-45b0-b4a6-b9ca163cd15b</zipfile_location>
-  <zipfile_datetime>20250108_063636</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-01-08T06:36:36Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063757</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:57Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1666338381</number>
@@ -5725,8 +5725,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH560 - Rhein km 560 - km 570</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=e49ad817-8da2-4abf-9cde-baf43052bc28</zipfile_location>
-  <zipfile_datetime>20240227_063712</zipfile_datetime>
-  <zipfile_datetime_iso8601>2024-02-27T06:37:12Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063757</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:57Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3531793732</number>
@@ -5734,8 +5734,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH570 - Rhein km 570 - km 580</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=25fa6170-3706-44ea-aaa8-893b45c9ed00</zipfile_location>
-  <zipfile_datetime>20240227_063712</zipfile_datetime>
-  <zipfile_datetime_iso8601>2024-02-27T06:37:12Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063757</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:57Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1152041078</number>
@@ -5743,8 +5743,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH580 - Mosel - Rhein km 580 - km 590</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=016c0460-9b4d-42ff-8162-c977cdbef8b2</zipfile_location>
-  <zipfile_datetime>20240227_063713</zipfile_datetime>
-  <zipfile_datetime_iso8601>2024-02-27T06:37:13Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063758</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:58Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2004498918</number>
@@ -5752,8 +5752,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH590 - Rhein km 590 - km 600</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=49dacfad-aaf6-4470-9eaf-5cc6deadf3c9</zipfile_location>
-  <zipfile_datetime>20250108_063637</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-01-08T06:36:37Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063758</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:58Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>444578567</number>
@@ -5761,8 +5761,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH600 - Rhein km 600 - km 610</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=c6ff54b3-abdc-4b8f-a164-78a6ec8d5c7e</zipfile_location>
-  <zipfile_datetime>20250225_063814</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-02-25T06:38:14Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063759</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:59Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2382538448</number>
@@ -5770,8 +5770,8 @@ wtwaxs Rhin : km 226.3 - 230.9</title>
   <title>1W7RH610 - Rhein km 610 - km 620</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=374bbade-a4a7-43ef-9ece-b9c67f4ca15d</zipfile_location>
-  <zipfile_datetime>20250225_063814</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-02-25T06:38:14Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063800</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:38:00Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>159292235</number>
@@ -6290,11 +6290,11 @@ Rhein-Herne-Kanal km 0 - km 10</title>
  <chart>
   <number>3185081875</number>
   <target_filename>1W7SR000.zip</target_filename>
-  <title>1W7SR000 - Mosel - Saar km 0 - km 10</title>
+  <title>1W7SR000 - Saar km 0 - km 10</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=0ef6c80a-c64a-400d-b06c-20fa9b00c3e7</zipfile_location>
-  <zipfile_datetime>20210908_095524</zipfile_datetime>
-  <zipfile_datetime_iso8601>2021-09-08T09:55:24Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063801</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:38:01Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1638053014</number>
@@ -6311,8 +6311,8 @@ Rhein-Herne-Kanal km 0 - km 10</title>
   <title>1W7SR020 - Saar km 20 - km 30</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=27e48aed-c006-49cf-be5d-38bd97c9a36e</zipfile_location>
-  <zipfile_datetime>20210908_095524</zipfile_datetime>
-  <zipfile_datetime_iso8601>2021-09-08T09:55:24Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063801</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:38:01Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3124680787</number>
@@ -6347,8 +6347,8 @@ Rhein-Herne-Kanal km 0 - km 10</title>
   <title>1W7SR060 - Saar km 60 - km 70</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=48bf1aa1-d8dc-48e0-a93d-fa8408447bcc</zipfile_location>
-  <zipfile_datetime>20210908_095525</zipfile_datetime>
-  <zipfile_datetime_iso8601>2021-09-08T09:55:25Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063802</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:38:02Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>963790025</number>
@@ -6464,8 +6464,8 @@ Rhein-Herne-Kanal km 0 - km 10</title>
   <title>1W7UH050 - Untere Havel-Wasserstraße (Spandau - Plaue) - Untere Havel-Wasserstraße km 50 - km 60</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=92dae421-93c6-4241-8012-f78d58fe3689</zipfile_location>
-  <zipfile_datetime>20251019_063835</zipfile_datetime>
-  <zipfile_datetime_iso8601>2025-10-19T06:38:35Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063803</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:38:03Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1507219107</number>
@@ -9372,8 +9372,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0610 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=4adad46e-16c5-436a-9f9d-d0c7b2422fcf</zipfile_location>
-  <zipfile_datetime>20260925_063752</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:52Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063712</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:12Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3673132005</number>
@@ -9381,8 +9381,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0617 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=6f588536-9c18-48f3-8b32-05482f0045b9</zipfile_location>
-  <zipfile_datetime>20260925_063753</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:53Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063713</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:13Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>192111237</number>
@@ -9390,8 +9390,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0624 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=c256077d-f484-44ef-9f08-d761fcd73211</zipfile_location>
-  <zipfile_datetime>20260925_063753</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:53Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063713</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:13Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>746543667</number>
@@ -9399,8 +9399,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0630 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=f704fbc0-452c-4fac-9db8-8640ee22f588</zipfile_location>
-  <zipfile_datetime>20260925_063753</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:53Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063714</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:14Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1949985150</number>
@@ -9408,8 +9408,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0637 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=4753a02e-f6e0-4fc7-804d-e3a3f74d75bc</zipfile_location>
-  <zipfile_datetime>20260925_063754</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:54Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063715</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:15Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>66181725</number>
@@ -9417,8 +9417,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0648 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=2c8c7110-b346-430a-9ade-c588be97760e</zipfile_location>
-  <zipfile_datetime>20260925_063755</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:55Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063715</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:15Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>483686828</number>
@@ -9426,8 +9426,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0658 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=c06e9d17-e475-4499-9be9-604723af281b</zipfile_location>
-  <zipfile_datetime>20260925_063756</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:56Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063715</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:15Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>159196148</number>
@@ -9435,8 +9435,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0670 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=ad203a99-3707-45cc-b9e8-f40f3b60629c</zipfile_location>
-  <zipfile_datetime>20260925_063756</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:56Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063716</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:16Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>443548807</number>
@@ -9444,8 +9444,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0680 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=68ecb081-c709-4e46-a18c-454eb043181d</zipfile_location>
-  <zipfile_datetime>20260925_063756</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:56Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063716</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:16Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1893021175</number>
@@ -9453,8 +9453,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0691 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=13f03d93-f9d6-449e-8912-0cac30ff9466</zipfile_location>
-  <zipfile_datetime>20260925_063757</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:57Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063717</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:17Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>4033207005</number>
@@ -9462,8 +9462,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0703 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=66224523-2919-4314-bed6-7f6c22d366a8</zipfile_location>
-  <zipfile_datetime>20260925_063757</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:57Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063717</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:17Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2947314701</number>
@@ -9471,8 +9471,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0713 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=84bfeb0d-79ca-42cc-8ecf-6b23caa6193a</zipfile_location>
-  <zipfile_datetime>20260925_063758</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:58Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063718</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:18Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>4059716547</number>
@@ -9480,8 +9480,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0721 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=31bcb1d0-d720-4794-85a3-78ec5a8ec5d3</zipfile_location>
-  <zipfile_datetime>20260925_063758</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:58Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063718</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:18Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2237805005</number>
@@ -9489,8 +9489,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0732 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=f963917e-191a-4111-b0bf-6cee00e12ab4</zipfile_location>
-  <zipfile_datetime>20260925_063758</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:58Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063719</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:19Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2099629654</number>
@@ -9498,8 +9498,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0742 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=eb6459d6-9079-4eb3-a29d-a7a9363d4d8f</zipfile_location>
-  <zipfile_datetime>20260925_063759</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:59Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063719</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:19Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>4025414956</number>
@@ -9507,8 +9507,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0753 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=48a3e2ec-6536-4969-827a-336b8bb86077</zipfile_location>
-  <zipfile_datetime>20260925_063759</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:59Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063720</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:20Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>4162489012</number>
@@ -9516,8 +9516,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0763 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=71af111f-4740-4950-a953-2a581791c51d</zipfile_location>
-  <zipfile_datetime>20260925_063759</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:37:59Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063720</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:20Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3615200534</number>
@@ -9525,8 +9525,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0774 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=1ef815bb-f090-4edb-9118-dd8996d3f7f9</zipfile_location>
-  <zipfile_datetime>20260925_063800</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:38:00Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063721</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:21Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1329827079</number>
@@ -9534,8 +9534,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0782 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=dc3b8426-1c99-43d8-9b5b-d6188aad8b08</zipfile_location>
-  <zipfile_datetime>20260925_063800</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:38:00Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063722</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:22Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1459164159</number>
@@ -9543,8 +9543,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0791 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=2358ba08-51c4-4990-96af-b4dbeed9e058</zipfile_location>
-  <zipfile_datetime>20260925_063801</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:38:01Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063723</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:23Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>99436281</number>
@@ -9552,8 +9552,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0802 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=c52fdab9-c828-4ef3-b0bc-b15699e69730</zipfile_location>
-  <zipfile_datetime>20260925_063801</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:38:01Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063723</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:23Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3711380288</number>
@@ -9561,8 +9561,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0809 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=bfe8ff7b-43e8-4654-94c4-34d0a321d860</zipfile_location>
-  <zipfile_datetime>20260925_063801</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:38:01Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063724</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:24Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3874537863</number>
@@ -9570,8 +9570,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0819 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=2eb8d47d-ade3-461b-a3c8-14a4fef23679</zipfile_location>
-  <zipfile_datetime>20260925_063802</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:38:02Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063725</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:25Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>1157895434</number>
@@ -9579,8 +9579,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0826 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=d0d51b31-272f-4c39-891a-25bff92f0c94</zipfile_location>
-  <zipfile_datetime>20260925_063802</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:38:02Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063725</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:25Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2446056493</number>
@@ -9588,8 +9588,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0833 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=80fb64b2-3434-4fea-8a3a-43731fdb0f24</zipfile_location>
-  <zipfile_datetime>20260925_063802</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:38:02Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063728</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:28Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>3107521112</number>
@@ -9597,8 +9597,8 @@ Dunaj rkm 1853,0 - 1853,6</title>
   <title>3R7D0843 - Dunarea - România</title>
   <format>Sailing Chart, International Chart</format>
   <zipfile_location>https://www.eurisportal.eu/AWFIENC/api/IENC/DownloadIENCMap?mapID=e0b9ee6f-04fc-4da8-82fc-31b37cde8232</zipfile_location>
-  <zipfile_datetime>20260925_063803</zipfile_datetime>
-  <zipfile_datetime_iso8601>2026-09-25T06:38:03Z</zipfile_datetime_iso8601>
+  <zipfile_datetime>20261204_063729</zipfile_datetime>
+  <zipfile_datetime_iso8601>2026-12-04T06:37:29Z</zipfile_datetime_iso8601>
  </chart>
  <chart>
   <number>2977438673</number>
