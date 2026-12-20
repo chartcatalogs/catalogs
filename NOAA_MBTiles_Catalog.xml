@@ -1,383 +1,390 @@
 <?xml version="1.0"?>
 <RncProductCatalogChartCatalogs>
   <Header>
-    <title>NOAA Vector Charts MBTiles</title>
-    <date_created>2023-08-02</date_created>
-    <time_created>00:08:00</time_created>
-    <date_valid>2023-08-02</date_valid>
-    <time_valid>00:08:00</time_valid>
-    <dt_valid>2023-08-02T00:08:00Z</dt_valid>
-    <ref_spec>Subset of NOAA ENC Product Catalog Technical Specifications</ref_spec>
+    <title>NOAA Raster Charts MBTiles</title>
+    <date_created>2026-12-20</date_created>
+    <time_created>13:43:26</time_created>
+    <date_valid>2026-12-20</date_valid>
+    <time_valid>13:43:26</time_valid>
+    <dt_valid>2026-12-20T13:43:26Z</dt_valid>
+    <ref_spec>Subset of NOAA Rnc Product Catalog Technical Specifications</ref_spec>
     <ref_spec_vers>1.0</ref_spec_vers>
     <s62AgencyCode>0</s62AgencyCode>
   </Header>
-  <!--https://distribution.charts.noaa.gov/ncds/index.html-->
   <chart>
     <number>ncds_01a</number>
-    <title>ncds_01a</title>
+    <title>ncds_01a [595 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_01a.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_000800</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:08:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_173500</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:35:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_01b</number>
-    <title>ncds_01b</title>
+    <title>ncds_01b [478 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_01b.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_000800</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:08:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_173500</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:35:00Z</zipfile_datetime_iso8601>
+  </chart>
+  <chart>
+    <number>ncds_01c</number>
+    <title>ncds_01c [137 MB]</title>
+    <format>Sailing Chart, International Chart</format>
+    <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_01c.mbtiles</zipfile_location>
+    <zipfile_datetime>20240528_173600</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:36:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_02a</number>
-    <title>ncds_02a</title>
+    <title>ncds_02a [323 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_02a.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_000800</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:08:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_173600</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:36:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_02b</number>
-    <title>ncds_02b</title>
+    <title>ncds_02b [507 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_02b.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_000800</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:08:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_173600</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:36:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_03</number>
-    <title>ncds_03</title>
+    <title>ncds_03 [577 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_03.mbtiles</zipfile_location>
-    <zipfile_datetime>220230802_000900</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:09:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_173600</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:36:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_04</number>
-    <title>ncds_04</title>
+    <title>ncds_04 [571 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_04.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_000900</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:09:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_173700</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:37:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_05</number>
-    <title>ncds_05</title>
+    <title>ncds_05 [534 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_05.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001000</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:10:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_173700</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:37:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_06</number>
-    <title>ncds_06</title>
+    <title>ncds_06 [374 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_06.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001000</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:10:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_173700</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:37:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_07</number>
-    <title>ncds_07</title>
+    <title>ncds_07 [611 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_07.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001000</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:10:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_173700</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:37:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_08</number>
-    <title>ncds_08</title>
+    <title>ncds_08 [355 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_08.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001000</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:10:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_173800</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:38:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_09</number>
-    <title>ncds_09</title>
+    <title>ncds_09 [592 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_09.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001100</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:11:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_173800</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:38:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_10</number>
-    <title>ncds_10</title>
+    <title>ncds_10 [592 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_10.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001100</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:11:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_173900</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:39:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_11</number>
-    <title>ncds_11</title>
+    <title>ncds_11 [562 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_11.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001100</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:11:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_173900</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:39:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_12</number>
-    <title>ncds_12</title>
+    <title>ncds_12 [419 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_12.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001200</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:12:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_173900</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:39:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_13</number>
-    <title>ncds_13</title>
+    <title>ncds_13 [363 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_13.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001200</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:12:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_173900</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:39:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_14</number>
-    <title>ncds_14</title>
+    <title>ncds_14 [606 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_14.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001200</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:12:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174000</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:40:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_15</number>
-    <title>ncds_15</title>
+    <title>ncds_15 [350 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_15.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001300</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:13:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174000</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:40:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_16</number>
-    <title>ncds_16</title>
+    <title>ncds_16 [308 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_16.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001300</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:13:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174000</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:40:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_17a</number>
-    <title>ncds_17a</title>
+    <title>ncds_17a [494 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_17a.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001300</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:00:13Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174100</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:41:00Z</zipfile_datetime_iso8601>
   </chart>
-   <chart>
+  <chart>
     <number>ncds_17b</number>
-    <title>ncds_17b</title>
+    <title>ncds_17b [174 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_17b.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001400</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:14:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174100</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:41:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_18</number>
-    <title>ncds_18</title>
+    <title>ncds_18 [403 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_18.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001400</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:14:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174100</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:41:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_19a</number>
-    <title>ncds_19a</title>
+    <title>ncds_19a [407 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_19a.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001400</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:14:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174200</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:42:00Z</zipfile_datetime_iso8601>
   </chart>
-   <chart>
+  <chart>
     <number>ncds_19b</number>
-    <title>ncds_19b</title>
+    <title>ncds_19b [416 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_19b.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001500</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:15:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174200</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:42:00Z</zipfile_datetime_iso8601>
   </chart>
-   <chart>
+  <chart>
     <number>ncds_19c</number>
-    <title>ncds_19c</title>
+    <title>ncds_19c [230 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_19c.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001500</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:15:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174200</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:42:00Z</zipfile_datetime_iso8601>
   </chart>
-   <chart>
+  <chart>
     <number>ncds_19d</number>
-    <title>ncds_19d</title>
+    <title>ncds_19d [118 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_19d.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001500</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:15:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174200</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:42:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_20a</number>
-    <title>ncds_20a</title>
+    <title>ncds_20a [424 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_20a.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001600</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:16:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174300</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:43:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_20b</number>
-    <title>ncds_20b</title>
+    <title>ncds_20b [371 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_20b.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001600</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:16:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174300</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:43:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_20c</number>
-    <title>ncds_20c</title>
+    <title>ncds_20c [632 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_20c.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001600</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:16:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174300</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:43:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_21</number>
-    <title>ncds_21</title>
+    <title>ncds_21 [34 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_21.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001600</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:16:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174300</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:43:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_22a</number>
-    <title>ncds_22a</title>
+    <title>ncds_22a [776 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_22a.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001700</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:17:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174400</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:44:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_22b</number>
-    <title>ncds_22b</title>
+    <title>ncds_22b [745 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_22b.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001700</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:17:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174400</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:44:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_23a</number>
-    <title>ncds_23a</title>
+    <title>ncds_23a [495 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_23a.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001800</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:18:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174400</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:44:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_23b</number>
-    <title>ncds_23b</title>
+    <title>ncds_23b [527 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_23b.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001800</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:18:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174500</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:45:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_24a</number>
-    <title>ncds_24a</title>
+    <title>ncds_24a [555 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_24a.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001800</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:18:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174500</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:45:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_24b</number>
-    <title>ncds_24b</title>
+    <title>ncds_24b [566 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_24b.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001800</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:18:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174500</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:45:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_25a</number>
-    <title>ncds_25a</title>
+    <title>ncds_25a [476 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_25a.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001900</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:19:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174600</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:46:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_25b</number>
-    <title>ncds_25b</title>
+    <title>ncds_25b [520 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_25b.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001900</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:19:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174600</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:46:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_26a</number>
-    <title>ncds_26a</title>
+    <title>ncds_26a [575 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_26a.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_001900</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:19:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174600</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:46:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_26b</number>
-    <title>ncds_26b</title>
+    <title>ncds_26b [435 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_26b.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_002000</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:20:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174700</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:47:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_27</number>
-    <title>ncds_27</title>
+    <title>ncds_27 [502 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_27.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_002100</zipfile_datetime>
-    <zipfile_datetime_iso8601>2023-08-02T00:21:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174700</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:47:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_28a</number>
-    <title>ncds_28a</title>
+    <title>ncds_28a [406 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_28a.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_002100</zipfile_datetime>
-    <zipfile_datetime_iso8601>2022-08-02T00:21:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174800</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:48:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_28b</number>
-    <title>ncds_28b</title>
+    <title>ncds_28b [586 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_28b.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_002100</zipfile_datetime>
-    <zipfile_datetime_iso8601>2022-08-02T00:21:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174800</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:48:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_29</number>
-    <title>ncds_29</title>
+    <title>ncds_29 [138 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_29.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_002200</zipfile_datetime>
-    <zipfile_datetime_iso8601>2022-08-02T00:22:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174800</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:48:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_30</number>
-    <title>ncds_30</title>
+    <title>ncds_30 [469 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_30.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_000125</zipfile_datetime>
-    <zipfile_datetime_iso8601>2022-08-02T00:01:25Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174900</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:49:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_31a</number>
-    <title>ncds_31a</title>
+    <title>ncds_31a [554 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_31a.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_002300</zipfile_datetime>
-    <zipfile_datetime_iso8601>2022-08-02T00:23:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_174900</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:49:00Z</zipfile_datetime_iso8601>
   </chart>
   <chart>
     <number>ncds_31b</number>
-    <title>ncds_31b</title>
+    <title>ncds_31b [604 MB]</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://distribution.charts.noaa.gov/ncds/mbtiles/ncds_31b.mbtiles</zipfile_location>
-    <zipfile_datetime>20230802_002300</zipfile_datetime>
-    <zipfile_datetime_iso8601>2022-08-02T00:23:00Z</zipfile_datetime_iso8601>
+    <zipfile_datetime>20240528_175000</zipfile_datetime>
+    <zipfile_datetime_iso8601>2024-05-28T17:50:00Z</zipfile_datetime_iso8601>
   </chart>
 </RncProductCatalogChartCatalogs>
