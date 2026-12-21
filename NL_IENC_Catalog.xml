@@ -3,31 +3,31 @@
   <Header>
     <title>Netherlands Inland ENC Charts</title>
     <date_created>2026-12-21</date_created>
-    <time_created>16:01:01</time_created>
+    <time_created>17:01:02</time_created>
     <date_valid>2026-12-21</date_valid>
-    <time_valid>16:01:01</time_valid>
-    <dt_valid>2026-12-21T16:01:01Z</dt_valid>
+    <time_valid>17:01:02</time_valid>
+    <dt_valid>2026-12-21T17:01:02Z</dt_valid>
     <ref_spec>Subset of NOAA Rnc Product Catalog Technical Specifications</ref_spec>
     <ref_spec_vers>1.0</ref_spec_vers>
     <s62AgencyCode>0</s62AgencyCode>
   </Header>
   <chart>
     <number>0</number>
-    <title>Waddenzee met Diepte 2026 - Week 51&#x2013; 26 MB (0)</title>
+    <title>Zeeland met Diepte &#x2013; 2026 &#x2013; Week 52&#x2013; 47 MB (0)</title>
+    <format>Sailing Chart, International Chart</format>
+    <zipfile_location>https://vaarweginformatie.nl/fdd/main/wicket/resource/org.apache.wicket.Application/downloadfileResource?fileId=4859770947</zipfile_location>
+    <zipfile_datetime>20261221_160236</zipfile_datetime>
+    <zipfile_datetime_iso8601>2026-12-21T16:02:36Z</zipfile_datetime_iso8601>
+    <target_filename>20261221_U7Inland_week 52_NL_alt1.zip</target_filename>
+  </chart>
+  <chart>
+    <number>1</number>
+    <title>Waddenzee met Diepte 2026 - Week 51&#x2013; 26 MB (1)</title>
     <format>Sailing Chart, International Chart</format>
     <zipfile_location>https://vaarweginformatie.nl/fdd/main/wicket/resource/org.apache.wicket.Application/downloadfileResource?fileId=4857759746</zipfile_location>
     <zipfile_datetime>20261218_111100</zipfile_datetime>
     <zipfile_datetime_iso8601>2026-12-18T11:11:00Z</zipfile_datetime_iso8601>
     <target_filename>20261218_U7Inland_Waddenzee_week 51_NL_alt1.zip</target_filename>
-  </chart>
-  <chart>
-    <number>1</number>
-    <title>Zeeland met Diepte &#x2013; 2026 &#x2013; Week 51&#x2013; 47 MB (1)</title>
-    <format>Sailing Chart, International Chart</format>
-    <zipfile_location>https://vaarweginformatie.nl/fdd/main/wicket/resource/org.apache.wicket.Application/downloadfileResource?fileId=4851782741</zipfile_location>
-    <zipfile_datetime>20261215_111255</zipfile_datetime>
-    <zipfile_datetime_iso8601>2026-12-15T11:12:55Z</zipfile_datetime_iso8601>
-    <target_filename>20261215_U7Inland_week 51_NL_alt1.zip</target_filename>
   </chart>
   <chart>
     <number>2</number>
